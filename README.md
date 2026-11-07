@@ -10,7 +10,7 @@ A lightweight CLI tool that formats `requirements.txt` files with consistent pac
 
 ## About
 
-`reqfmt` is useful for Python projects with hand-edited or merged `requirements.txt` files. It normalizes casing, collapses messy extras spacing, sorts requirements alphabetically, and removes duplicates. It’s designed as a small, focused alternative to heavier dependency formatters.
+`reqfmt` is useful for Python projects with hand-edited or merged `requirements.txt` files. It normalizes casing, collapses messy extras spacing, sorts requirements alphabetically, and removes duplicates. It's designed as a small, focused alternative to heavier dependency formatters.
 
 ## Features
 
@@ -59,20 +59,21 @@ reqfmt requirements.txt -o requirements-formatted.txt
 
 ## Project Structure
 
-```
-reqfmt/
-├── README.md
-├── pyproject.toml
-├── reqfmt.py
-├── docs/
-├── tests/
+```text
+.gitignore
+LICENSE
+README.md
+docs/
+│   └── index.md
+pyproject.toml
+reqfmt.py
+tests/
 │   └── test_reqfmt.py
-└── .gitignore
 ```
 
 ## Tags / Keywords
 
-`requirements.txt`, `pip`, `format`, `cli`, `devtools`, `python`
+`requirements`, `pip`, `format`, `cli`, `devtools`, `python`
 
 ## License
 
